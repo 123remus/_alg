@@ -763,12 +763,3 @@ OK
   <https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/>
 
 ---
-
-## 17. 來源與授權
-
-- `lean4py/` 來自課程 repo 的 `04-理論/02-數學/_ai/lean4py`，
-  作者為陳鍾誠（Chung-Chen Chen），授權為 MIT。
-- 本作業的 `lean4py/prover.py` 修正了 `tableau_prove` 的
-  per-branch `expanded` 問題；其餘模組保持原樣。
-- 第 1 節的觀念整理自 Gemini 的回答，並改寫成適合本課程的說明。
-- 本作業的 Python 範例與 28 個測試皆已實際執行通過。
