@@ -1,0 +1,10 @@
+name = "lambda_calc"
+version = "0.1.0"
+defaultTargets = ["lambda_calc"]
+
+[[lean_lib]]
+name = "LambdaCalculus"
+
+[[lean_exe]]
+name = "lambda_calc"
+root = "Main"
